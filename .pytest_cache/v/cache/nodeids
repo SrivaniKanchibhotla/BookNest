@@ -1,0 +1,13 @@
+[
+  ".venv/data/starter/test_pricing.py::test_add_gst_custom_rate",
+  ".venv/data/starter/test_pricing.py::test_add_gst_default_rate",
+  ".venv/data/starter/test_pricing.py::test_delivery_fee_above_threshold",
+  ".venv/data/starter/test_pricing.py::test_delivery_fee_below_threshold",
+  ".venv/data/starter/test_pricing.py::test_delivery_fee_exactly_threshold",
+  ".venv/data/starter/test_pricing.py::test_loyalty_points_basic",
+  ".venv/data/starter/test_pricing.py::test_loyalty_points_below_hundred",
+  ".venv/data/starter/test_pricing.py::test_loyalty_points_exact_hundred",
+  ".venv/data/starter/test_pricing.py::test_member_price_basic",
+  ".venv/data/starter/test_pricing.py::test_member_price_full_discount",
+  ".venv/data/starter/test_pricing.py::test_member_price_zero_discount"
+]
